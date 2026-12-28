@@ -24,7 +24,11 @@ The app supports uploaded images and a built-in synthetic sample scene.
    `streamlit_app.py`.
 4. Choose Python 3.11.
 
-Dependencies are installed from `requirements.txt`. If custom detector weights
-(`runs_detect/car_person_detector/weights/best.pt`) or a trained color model
-(`car_color_classifier.pt`) are not included, the app uses pretrained YOLOv8n
-and HSV color classification in `auto` mode.
+Python dependencies are installed from `requirements.txt`; Linux runtime
+libraries required by OpenCV are installed from `packages.txt`. If custom
+detector weights (`runs_detect/car_person_detector/weights/best.pt`) or a
+trained color model (`car_color_classifier.pt`) are not included, the app uses
+pretrained YOLOv8n and HSV color classification in `auto` mode.
+
+After changing these deployment files, push the commit to GitHub and reboot or
+redeploy the app so Community Cloud installs the system packages.
