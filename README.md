@@ -250,8 +250,8 @@ runs/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/Apex-afk/Car-color-detection-and-person-counter.git
-cd Car-color-detection-and-person-counter
+git clone https://github.com/Vn18dev/car-color-detection-model.git
+cd car-color-detection-model
 ```
 
 ### 2. Create the Python environment
@@ -546,8 +546,9 @@ Please refer to the original dataset pages for their current licenses and attrib
 
 **Vaibhav Nikam**
 
-GitHub:  
-https://github.com/Vn18dev
+Electronics and Telecommunication Engineering Student
+
+GitHub: [VN-18](https://github.com/Vn18dev)
 
 ---
 
